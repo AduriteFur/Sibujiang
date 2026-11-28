@@ -14,17 +14,19 @@ This bot is written in lua cuz i fucking hate ts js and py
 ## INSTALL
 
 Run the menu.lua in the folder scripts in the project root
-DO NOT RUN IT ON LUVIT IT ISNT BUILT FOR LUVIT
+DO NOT RUN menu.lua ON LUVIT IT ISNT BUILT FOR LUVIT
 most importantly press 4 when in the menu to install all the stuff needed like deps luvit and etc
 
 ## DEPS
 
 - Linux Host Machine
-- Lua (5.4 - 5.5)
-- Run the menu.lua file
+- Lua (5.4 - 5.5 specifically for the menu) / luvit
+- Run the menu.lua file on lua
 
 ## NOTES AND COMMENTS
 
 if you would like to maintain the bot please read MANUAL.md
 also if you wanna help out feel free to make prs and etc
 also this bot is not made to be used for distribution this is made to only be on a single server / guild
+
+Most importantly this project barely uses ai the only time ai was used was for docker images and debuggin
