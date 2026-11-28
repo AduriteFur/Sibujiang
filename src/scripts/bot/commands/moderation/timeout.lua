@@ -78,7 +78,7 @@ function command.init(interaction, l, args)
     local verbose = args.verbose or false
 
     local success, err = pcall(function()
-        guild:setTimeout(member, time * 60, reason)
+        member:timeoutFor(time * 60)
     end)
 
     if success then
