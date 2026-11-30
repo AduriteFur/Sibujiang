@@ -2,10 +2,10 @@
 name = "Two Turn Tables and a Microphone"
 
 [bot.META]
-major = 0
-minor = 7
-hotfix = 2
-codename = "Homer Simpson [REALLY EARLY DEV]"
+major = 1
+minor = 2
+hotfix = 5
+codename = "Marge Simpson [REALLY EARLY DEV]"
 link = "https://github.com/AduriteFur/Two-Turn-Tables-and-a-Microphone"
 
 [CONF.debug]
@@ -28,4 +28,5 @@ max_per_users = 5
 debounce_seconds = 120
 
 [CONF.oil]
+enabled = false
 path = "src/assets/oil"
