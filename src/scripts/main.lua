@@ -7,7 +7,6 @@ _G.tam = {}
 local tam = _G.tam
 
 -- shitass fix idk
-getfenv(0).require = require
 package.path = package.path
     .. ";./deps/share/lua/5.5/?.lua"
     .. ";./deps/share/lua/5.5/?/init.lua"
