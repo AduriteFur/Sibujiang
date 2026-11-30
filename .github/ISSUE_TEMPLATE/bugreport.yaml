@@ -1,13 +1,13 @@
-name: Bug Report
-description: report an issue.
+name: bug Report
+description: report an issue
 title: "[BUG] "
 labels: ["bug"]
 body:
   - type: textarea
     id: description
     attributes:
-      label: explain what happened?
-      description: describe the bug.
+      label: explain what happened
+      description: describe the bug
     validations:
       required: true
 
@@ -15,7 +15,7 @@ body:
     id: reproduction
     attributes:
       label: how to reproduce it
-      description: retrace ur steps buddy boy.
+      description: retrace ur steps buddy boy
       placeholder: |
         1. Run ...
         2. Execute ...
@@ -34,6 +34,6 @@ body:
     id: logs
     attributes:
       label: logs
-      description: include relevent logs (look for your bot tokens in there).
+      description: include relevent logs (look for your bot tokens in there to remove them no one wants ur token bradar)
     validations:
       required: false
