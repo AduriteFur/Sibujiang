@@ -1,0 +1,18 @@
+name: feedback
+description: give feedback
+title: "[FEEDBACK] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this issue!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: feedback
+      description: show us support or stuff.
+      placeholder: type stuff here
+    validations:
+      required: true

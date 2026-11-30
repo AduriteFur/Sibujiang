@@ -1,0 +1,39 @@
+name: Bug Report
+description: report an issue.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: explain what happened?
+      description: describe the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: how to reproduce it
+      description: retrace ur steps buddy boy.
+      placeholder: |
+        1. Run ...
+        2. Execute ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: logs
+      description: include relevent logs (look for your bot tokens in there).
+    validations:
+      required: false

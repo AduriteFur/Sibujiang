@@ -1,0 +1,18 @@
+name: question
+description: ask a question.
+title: "[QUESTION] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this issue!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: question
+      description: ask smth.
+      placeholder: ask smth bro
+    validations:
+      required: true
