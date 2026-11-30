@@ -8,14 +8,14 @@ local command = {
     CommSide = "slash",
 
     args = {
-        memberArg = {
+        {
             Name = "member",
             Display = "Member",
             Desc = "The member whose avatar to retrieve",
             Type = _G.tam.Enums.ArgumentType.USER,
             Required = true
         },
-        sizeArg = {
+        {
             Name = "size",
             Display = "Size",
             Desc = "The avatar image size",

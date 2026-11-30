@@ -1,6 +1,6 @@
 local Event = {
-    Name = "christmas_just_a_week_away",
-    Desc = "christmas is in a week woohoo!",
+    Name = "eventTest",
+    Desc = "test / sample event",
     eventType = "dbg",
     Enabled = true,
 }

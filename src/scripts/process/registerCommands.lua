@@ -108,6 +108,8 @@ function rsComms.init()
     for name, modulePath in pairs(tam.Comms.succeeds) do
         local module = require(modulePath)
 
+
+
         local slashCommand = tam.slash.slashCommand(
             module.Name,
             module.Desc
@@ -115,7 +117,7 @@ function rsComms.init()
 
         local sortedArgs = {}
 
-        for _, arg in pairs(module.args or {}) do
+        for _, arg in ipairs(module.args or {}) do
             sortedArgs[#sortedArgs + 1] = arg
         end
 
@@ -144,13 +146,16 @@ function rsComms.init()
             slashCommand = slashCommand:addOption(option)
         end
 
+        local started = os.clock()
+
         local success, result, err = pcall(
             tam.client.createGlobalApplicationCommand,
             tam.client,
             slashCommand
         )
 
-        if tam.config.CONF.debug.logging == true then
+        if tam.config.CONF.debug.logging then
+            print(name, "registration took", os.clock() - started, "seconds")
             print("pcall:", success)
             print("result:", tostring(result))
             print("error:", tostring(err))

@@ -37,21 +37,21 @@ local command = {
     CommSide = "slash",
 
     args = {
-        memberArg = {
+        {
             Name = "member",
             Display = "Member",
             Desc = "target",
             Type = _G.tam.Enums.ArgumentType.USER,
             Required = true
         },
-        reasonArg = {
+        {
             Name = "reason",
             Display = "Reason",
             Desc = "reason to kick the target",
             Type = _G.tam.Enums.ArgumentType.STRING,
             Required = false,
         },
-        verboseArg = {
+        {
             Name = "verbose",
             Display = "Verbose",
             Desc = "shows an embed or not",

@@ -37,14 +37,14 @@ local command = {
     CommSide = "slash",
 
     args = {
-        memberArg = {
+        {
             Name = "member",
             Display = "Member",
             Desc = "target",
             Type = _G.tam.Enums.ArgumentType.USER,
             Required = true
         },
-        timeArg = {
+        {
             Name = "time",
             Display = "Time",
             Desc = "timeout duration in minutes (0.5 to 10080)",
@@ -53,14 +53,14 @@ local command = {
             MinValue = 0.5,
             MaxValue = 10080
         },
-        reasonArg = {
+        {
             Name = "reason",
             Display = "Reason",
             Desc = "reason for the timeout",
             Type = _G.tam.Enums.ArgumentType.STRING,
             Required = false,
         },
-        verboseArg = {
+        {
             Name = "verbose",
             Display = "Verbose",
             Desc = "shows an embed or not",

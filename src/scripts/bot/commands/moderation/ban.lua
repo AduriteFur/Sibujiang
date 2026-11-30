@@ -37,14 +37,14 @@ local command = {
     CommSide = "slash",
 
     args = {
-        memberArg = {
+        {
             Name = "member",
             Display = "Member",
             Desc = "target",
             Type = _G.tam.Enums.ArgumentType.USER,
             Required = true
         },
-        timeArg = {
+        {
             Name = "time",
             Display = "Time",
             Desc = "time for the person to get unbanned in days (use -1 for permaBans)",
@@ -53,14 +53,14 @@ local command = {
             MinValue = -1,
             MaxValue = 30
         },
-        reasonArg = {
+        {
             Name = "reason",
             Display = "Reason",
             Desc = "reason to ban the target",
             Type = _G.tam.Enums.ArgumentType.STRING,
             Required = false,
         },
-        verboseArg = {
+        {
             Name = "verbose",
             Display = "Verbose",
             Desc = "shows an embed or not",
