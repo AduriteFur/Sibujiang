@@ -443,17 +443,38 @@ local actions = {
             for _, package in ipairs(packages) do
                 print("[Lit] Installing " .. package .. "...")
 
-                local command = string.format(
-                    "cd %s && ./lit install %s",
-                    shellQuote(projectRoot),
-                    shellQuote(package)
-                )
+                if package == "GitSparTV/discordia-slash" then
+                    print("[Git] Cloning official discordia-slash repository...")
 
-                local ok = os.execute(command)
+                    local packageDir = projectRoot .. "/deps/discordia-slash"
 
-                if not commandSuccess(ok) then
-                    print("[Lit] Failed to install: " .. package)
-                    return
+                    local command = string.format(
+                        "rm -rf %s && git clone --depth 1 https://github.com/GitSparTV/discordia-slash.git %s",
+                        shellQuote(packageDir),
+                        shellQuote(packageDir)
+                    )
+
+                    local ok = os.execute(command)
+
+                    if not commandSuccess(ok) then
+                        print("[Git] Failed to clone discordia-slash.")
+                        return
+                    end
+
+                    print("[Git] discordia-slash cloned successfully.")
+                else
+                    local command = string.format(
+                        "cd %s && ./lit install %s",
+                        shellQuote(projectRoot),
+                        shellQuote(package)
+                    )
+
+                    local ok = os.execute(command)
+
+                    if not commandSuccess(ok) then
+                        print("[Lit] Failed to install: " .. package)
+                        return
+                    end
                 end
             end
 

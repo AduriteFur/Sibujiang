@@ -13,11 +13,14 @@ package.path = package.path
 
 -- modules
 local discordia = require("discordia")
+require("discordia-interactions")
+
 local tinytoml = require("tinytoml")
 local pretty = require("pretty-print")
 local rsComms = require("./process/registerCommands")
 local rsMods = require("./process/registerModules")
 local globalAssign = require("./utils/templates/globalAssign")
+
 tam.slash = require("discordia-slash").util.tools()
 
 -- variables
@@ -29,10 +32,17 @@ print("Starting up [" ..
     tam.config.bot.name ..
     " v" ..
     tam.config.bot.META.major ..
-    "." .. tam.config.bot.META.minor .. "." .. tam.config.bot.META.hotfix .. " " .. tam.config.bot.META.codename .. "]")
+    "." ..
+    tam.config.bot.META.minor ..
+    "." ..
+    tam.config.bot.META.hotfix ..
+    " " ..
+    tam.config.bot.META.codename ..
+    "]")
 
-tam.client:on('ready', function()
-    print('Logged in as ' .. tam.client.user.username)
+tam.client:on("ready", function()
+    print("Logged in as " .. tam.client.user.username)
+
     rsComms.init()
     rsMods.init()
 end)
