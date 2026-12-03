@@ -26,7 +26,7 @@ local command = {
 }
 
 local rootUtils = require("src.scripts.utils.rootUtils")
-local ytdlp = rootUtils.resolvePath(tam.config.CONF.paths.ytdlp)
+local ytdlp = rootUtils.resolvePath(tam.config.CONF.paths.Apps.ytdlp)
 
 local function Quote(str)
     return "'" .. tostring(str):gsub("'", "'\\''") .. "'"

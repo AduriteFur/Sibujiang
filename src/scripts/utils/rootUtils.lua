@@ -6,6 +6,10 @@ local rootUtils = {}
 
 function rootUtils.getRoot()
     local pipe = io.popen("realpath .")
+    if pipe == nil then
+        return
+    end
+
     local root = pipe:read("*l")
     pipe:close()
     return root
