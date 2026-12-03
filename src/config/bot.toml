@@ -1,5 +1,5 @@
 [bot]
-name = "Two Turn Tables and a Microphone"
+name = "sibujiang"
 
 [bot.META]
 major = 1
@@ -15,7 +15,7 @@ debugcommands = false
 
 [CONF.bot]
 prefix_enabled = false
-prefixes = ["tttam!", "tam!", "tm!"]
+prefixes = ["sibu!", "jiang!", "sibuxiang!", "sxg!"]
 send_firstwords = true
 firstword = "michael"
 
