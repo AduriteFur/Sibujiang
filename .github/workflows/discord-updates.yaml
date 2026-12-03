@@ -29,7 +29,7 @@ jobs:
           url=$(jq -r '.head_commit.url // .compare' "$event")
           short_sha="${sha:0:7}"
 
-          content=$(printf '**TAM has been updated!**\n\n**Branch:** `%s`\n**Commit:** [`%s`](%s)\n**Author:** %s\n**Message:** %s' \
+          content=$(printf '**Sibujiang has been updated!**\n\n**Branch:** `%s`\n**Commit:** [`%s`](%s)\n**Author:** %s\n**Message:** %s' \
             "$branch" "$short_sha" "$url" "$author" "$message")
 
           jq -n \
