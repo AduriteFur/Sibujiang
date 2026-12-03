@@ -10,8 +10,8 @@ link = "https://github.com/AduriteFur/Two-Turn-Tables-and-a-Microphone"
 
 [CONF.debug]
 logging = false
-extrainfo = false    # not recommended for production
-debugcommands = true
+extrainfo = false     # not recommended for production
+debugcommands = false
 
 [CONF.bot]
 prefix_enabled = false
