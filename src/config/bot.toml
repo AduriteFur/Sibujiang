@@ -19,14 +19,27 @@ prefixes = ["tttam!", "tam!", "tm!"]
 send_firstwords = true
 firstword = "michael"
 
-[CONF.daniel]
-enabled = false
+[CONF.paths]
+temp = "/temp"
 
-[CONF.daniel.queue]
+[CONF.paths.Apps]
+ytdlp = "/src/bin/ytdlp"
+ffmpeg = "/src/bin/ffmpeg"
+
+[CONF.ai]
+enabled = false
+model = "qwen3:4b"           # low level bot
+endpoint = "127.0.0.1:11434"
+
+[CONF.ai.paths]
+channel = "null"
+systemPrompt = "/src/config/ai/prompt.md"
+
+[CONF.ai.queue]
 max_pending = 20
 max_per_users = 5
 debounce_seconds = 120
 
 [CONF.oil]
 enabled = false
-path = "src/assets/oil"
+path = "/src/assets/oil"

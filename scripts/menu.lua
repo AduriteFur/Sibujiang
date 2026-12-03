@@ -380,6 +380,11 @@ local actions = {
                 return
             end
 
+            if not commandExists("git") then
+                print("[Install] git is required but was not found.")
+                return
+            end
+
             if manager.runtimeDeps then
                 print("[System] Installing runtime dependencies...")
                 if not installSystemPackages(manager, manager.runtimeDeps) then
