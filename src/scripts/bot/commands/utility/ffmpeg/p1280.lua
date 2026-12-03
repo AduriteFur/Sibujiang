@@ -1,8 +1,8 @@
 local command = {
     Name = "p1280",
-    Display = "preview1280",
-    Desc = "does the preview 1280 logo edit",
-    Permission = 0,
+    Display = "ffmpeg_preview1280",
+    Desc = "compresses the shit out of a piece of media",
+    Permission = 32768,
     Enabled = true,
     CommSide = "slash",
 

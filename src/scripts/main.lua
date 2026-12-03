@@ -44,7 +44,9 @@ tam.client:on("ready", function()
     print("Logged in as " .. tam.client.user.username)
 
     rsComms.init()
+    print("Commands ready!")
     rsMods.init()
+    print("Modules ready!")
 end)
 
 print("Attempting to log in")

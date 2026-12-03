@@ -111,7 +111,7 @@ function rsComms.init()
 
 
         local slashCommand = tam.slash.slashCommand(
-            module.Name,
+            module.Display,
             module.Desc
         )
 
