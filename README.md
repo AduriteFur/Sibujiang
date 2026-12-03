@@ -1,4 +1,4 @@
-# Two Turn Tables and a Microphone // TAM / TTAM
+# Sibujiang // A lua based discord bot
 
 A discord bot made for a friend group of mine
 This bot is public cuz whatevs
@@ -8,7 +8,6 @@ This bot is public cuz whatevs
 This bot was made for a friend group of mine which makes this bot a joke bot
 If you wanna set this up be my guest cuz idk
 This bot is written in lua uses discordia and other addons
-This bot cannot be visualized well so im just not gonna add images
 This bot is written in lua cuz i fucking hate ts js and py
 
 ## INSTALL
