@@ -65,8 +65,8 @@ local function setupTables()
         end
 
         if success and type(required) == "table" then
-            assert(type(required.Name) == "string", "Command is missing a valid Name: " .. modulePath)
-            local name = required.Name:lower()
+            assert(type(required.Display) == "string", "Command is missing a valid Name: " .. modulePath)
+            local name = required.Display:lower()
 
             if required.CommType == "dbg"
                 and tam.config.CONF.debug.debugcommands == false then
