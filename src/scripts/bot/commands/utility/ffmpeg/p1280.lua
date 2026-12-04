@@ -134,7 +134,7 @@ local function Cleanup(path)
     end
 end
 
-local filterComplex = [[
+local filterComplexbak = [[
 [0:v]scale=@WIDTH@:@HEIGHT@:flags=lanczos,setsar=1,split=12[vin0][vin1][vin2][vin3][vin4][vin5][vin6][vin7][vin8][vin9][vin10][vin11];
 [@AUDIO@]asplit=12[ain0][ain1][ain2][ain3][ain4][ain5][ain6][ain7][ain8][ain9][ain10][ain11];
 
@@ -152,6 +152,68 @@ local filterComplex = [[
 nullsrc=size=@WIDTH@x@HEIGHT@:rate=30,format=rgb24,geq=r=128:g=128:b=128,format=bgr32[dispY];
 
 [v2base][dispX][dispY]displace=edge=wrap,format=yuv420p[v2wave];
+
+nullsrc=size=@HALFWIDTH@x@HALFHEIGHT@:rate=30,trim=duration=1,format=gray,geq=lum='if(gt(random(1),0.9997),255,0)',scale=@WIDTH@:@HEIGHT@:flags=neighbor,format=rgb24,colorkey=black:0.01:0.0,colorchannelmixer=aa=0.85[spec2];
+
+[v2wave][spec2]overlay=shortest=1,setsar=1[v2];
+
+[ain2]atrim=start=0:duration=1,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*0.890899,aresample=48000,atempo=1.122462[a2];
+
+[vin3]trim=start=0:duration=1,setpts=PTS-STARTPTS,hue=h=21.6,eq=brightness=0.15:saturation=1.3,setsar=1[v3];
+[ain3]atrim=start=0:duration=1,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.059463,aresample=48000,atempo=0.943874[a3];
+
+[vin4]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,setsar=1[v4];
+[ain4]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000[a4];
+
+[vin5]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hue=h=21.6,eq=brightness=0.15:saturation=1.3,hflip,setsar=1[v5];
+[ain5]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.122462,aresample=48000,atempo=0.890899[a5];
+
+[vin6]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hue=h=70,eq=brightness=0.22:gamma=1.30:saturation=1.25,setsar=1[v6];
+[ain6]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.059463,aresample=48000,atempo=0.943874[a6];
+
+[vin7]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hue=h=90,eq=brightness=0.22:gamma=1.25:saturation=1.35,hflip,setsar=1[v7];
+[ain7]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.189207,aresample=48000,atempo=0.840896[a7];
+
+[vin8]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hue=h=180,eq=brightness=0.22:gamma=1.30:saturation=1.25,setsar=1[v8];
+[ain8]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*0.890899,aresample=48000,atempo=1.122462[a8];
+
+[vin9]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hflip,setsar=1[v9];
+[ain9]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000[a9];
+
+[vin10]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hue=h=54,eq=brightness=0.15:saturation=1.3,setsar=1[v10];
+[ain10]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.059463,aresample=48000,atempo=0.943874[a10];
+
+[vin11]trim=start=0:duration=0.5,setpts=PTS-STARTPTS,hue=h=90,eq=brightness=0.22:gamma=1.25:saturation=1.35,hflip,setsar=1[v11];
+[ain11]atrim=start=0:duration=0.5,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.189207,aresample=48000,atempo=0.840896[a11];
+
+[v0][a0][v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7][v8][a8][v9][a9][v10][a10][v11][a11]concat=n=12:v=1:a=1[vcat][acat];
+
+[vcat]fps=30,format=yuv420p[vout];
+[acat]anull[aout]
+]]
+
+local filterComplex = [[
+[0:v]scale=@WIDTH@:@HEIGHT@:flags=lanczos,setsar=1,split=12[vin0][vin1][vin2][vin3][vin4][vin5][vin6][vin7][vin8][vin9][vin10][vin11];
+[@AUDIO@]asplit=12[ain0][ain1][ain2][ain3][ain4][ain5][ain6][ain7][ain8][ain9][ain10][ain11];
+
+[vin0]trim=start=0:duration=1,setpts=PTS-STARTPTS,setsar=1[v0];
+[ain0]atrim=start=0:duration=1,asetpts=PTS-STARTPTS,aresample=48000[a0];
+
+[vin1]trim=start=0:duration=1,setpts=PTS-STARTPTS,hue=h=21.6,eq=brightness=0.15:saturation=1.3,setsar=1[v1];
+[ain1]atrim=start=0:duration=1,asetpts=PTS-STARTPTS,aresample=48000,asetrate=48000*1.059463,aresample=48000,atempo=0.943874[a1];
+
+[vin2]trim=start=0:duration=1,setpts=PTS-STARTPTS,hue=h=180,eq=brightness=0.22:gamma=1.30:saturation=1.25,crop=iw/2:ih:iw/2:0,split=2[m2a][m2b];
+[m2a]hflip[m2flip];
+[m2flip][m2b]hstack=inputs=2,setsar=1,format=bgr32[v2base];
+
+[1:v]fps=30,setpts=PTS-STARTPTS,scale=@WIDTH@:@HEIGHT@:flags=bilinear,eq=contrast=0.4,hue=b=-0.033,format=bgr32[dispX];
+nullsrc=size=@WIDTH@x@HEIGHT@:rate=30,format=rgb24,geq=r=128:g=128:b=128,format=bgr32[dispY];
+
+[v2base]scale=@WIDTH@:@HEIGHT@:flags=bilinear,setsar=1,format=bgr32[v2fixed];
+[dispX]scale=@WIDTH@:@HEIGHT@:flags=bilinear,setsar=1,format=bgr32[dispXfixed];
+[dispY]scale=@WIDTH@:@HEIGHT@:flags=bilinear,setsar=1,format=bgr32[dispYfixed];
+
+[v2fixed][dispXfixed][dispYfixed]displace=edge=wrap,format=yuv420p[v2wave];
 
 nullsrc=size=@HALFWIDTH@x@HALFHEIGHT@:rate=30,trim=duration=1,format=gray,geq=lum='if(gt(random(1),0.9997),255,0)',scale=@WIDTH@:@HEIGHT@:flags=neighbor,format=rgb24,colorkey=black:0.01:0.0,colorchannelmixer=aa=0.85[spec2];
 

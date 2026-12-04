@@ -1,6 +1,6 @@
 local command = {
     Name = "christmas_just_a_week_away_week",
-    Display = "christmas_just_a_week_away_week",
+    Display = "fun_xmas_just_a_week_away_week",
     Desc = "woohoo! im so happy about this information",
     Permission = 0,     -- for members
     Enabled = true,

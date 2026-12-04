@@ -3,7 +3,7 @@ local json = require("json")
 
 local command = {
     Name = "quote",
-    Display = "quote",
+    Display = "fun_quote",
     Desc = "random quote from an api",
     Permission = 0,
     Enabled = true,
