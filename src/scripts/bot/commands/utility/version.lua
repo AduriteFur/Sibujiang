@@ -1,6 +1,6 @@
 local command = {
     Name = "version",
-    Display = "version",
+    Display = "utility_version",
     Desc = "shows the version",
     Permission = 0, -- for members
     Enabled = true,

@@ -1,6 +1,6 @@
 local command = {
     Name = "avatar",
-    Display = "avatar",
+    Display = "utility_avatar",
     Desc = "returns a user's avatar",
     Permission = 0, -- for members
     Enabled = true,

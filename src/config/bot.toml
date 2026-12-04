@@ -9,7 +9,7 @@ codename = "Marge Simpson [REALLY EARLY DEV]"
 link = "https://github.com/AduriteFur/Sibujiang"
 
 [CONF.debug]
-logging = false
+logging = true
 extrainfo = false     # not recommended for production
 debugcommands = false
 

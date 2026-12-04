@@ -29,7 +29,7 @@ local embedFailjson = [[
 
 local command = {
     Name = "kick",
-    Display = "kick",
+    Display = "moderation_kick",
     Desc = "kicks a member",
     Permission = 2, -- for members
     Enabled = true,

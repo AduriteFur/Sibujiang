@@ -29,7 +29,7 @@ local embedFailjson = [[
 
 local command = {
     Name = "timeout",
-    Display = "timeout",
+    Display = "moderation_timeout",
     Desc = "timeout a member for a specified duration",
     Permission = 1099511627776,
     Enabled = true,

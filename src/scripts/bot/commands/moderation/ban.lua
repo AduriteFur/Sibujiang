@@ -29,7 +29,7 @@ local embedFailjson = [[
 
 local command = {
     Name = "ban",
-    Display = "ban",
+    Display = "moderation_ban",
     Desc = "bans a member",
     Permission = 4, -- for members
     Enabled = true,

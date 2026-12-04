@@ -1,6 +1,6 @@
 local command = {
     Name = "download",
-    Display = "download",
+    Display = "ytdlp_download",
     Desc = "downloads media from a URL",
     Permission = 32768, -- for members
     Enabled = true,

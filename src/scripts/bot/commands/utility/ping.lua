@@ -2,7 +2,7 @@ local tam = _G.tam
 
 local command = {
     Name = "ping",
-    Display = "ping",
+    Display = "utility_ping",
     Desc = "pong!",
     Permission = 0,     -- for members
     Enabled = true,
