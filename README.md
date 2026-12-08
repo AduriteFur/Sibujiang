@@ -17,7 +17,7 @@ DO NOT RUN menu.lua ON LUVIT IT ISNT BUILT FOR LUVIT
 most importantly press 4 when in the menu to install all the stuff needed like deps luvit and etc
 
 run this!
-\/ \/ \/
+↓↓↓
 ```
 lua scripts/menu.lua --install
 ```
