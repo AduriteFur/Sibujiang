@@ -71,7 +71,7 @@ function command.init(interaction, l, args)
         "--no-playlist",
         "--no-progress",
         "--no-warnings",
-        "--max-filesize", "9M",
+        "--max-filesize", "35M",
         "--print", "after_move:filepath",
         "-o", Quote(output),
         Quote(url),

@@ -16,7 +16,6 @@ local fixers = {
     ["twitter.com"] = "fxtwitter.com",
     ["instagram.com"] = "kkinstagram.com",
     ["bsky.app"] = "fxbsky.app",
-    ["pixiv.net"] = "phixiv.net",
     ["tumblr.com"] = "tpmblr.com",
     ["twitch.tv"] = "fxtwitch.seria.moe",
     ["threads.net"] = "fixthreads.net",
