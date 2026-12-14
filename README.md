@@ -18,6 +18,7 @@ most importantly press 4 when in the menu to install all the stuff needed like d
 
 run this!
 ↓↓↓
+
 ```
 lua scripts/menu.lua --install
 ```
@@ -35,3 +36,9 @@ also if you wanna help out feel free to make prs and etc
 also this bot is not made to be used for distribution this is made to only be on a single server / guild
 
 Most importantly this project barely uses ai the only time ai was used was for docker images and debuggin
+
+## CREDITS
+
+credit to pastebin user SWITCHLITE for the preview 1280 ffmpeg commands
+credit to bilibili for fabulous beats / youshouyan
+also credit to my friends for testing this shitass bot

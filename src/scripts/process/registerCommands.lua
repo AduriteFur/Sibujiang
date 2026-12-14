@@ -172,6 +172,14 @@ function rsComms.init()
         end
     end
 
+    print("Newly Registered: " ..
+        #tam.Comms.registered ..
+        "Commands Newly Skipped: " ..
+        #tam.Comms.skipped ..
+        " Commands Failed: " ..
+        #tam.Comms.failed ..
+        " Commands")
+
     tam.client:on("slashCommand", function(interaction, command, args)
         local member = interaction.member
         local name = (command.Name or command.name):lower()

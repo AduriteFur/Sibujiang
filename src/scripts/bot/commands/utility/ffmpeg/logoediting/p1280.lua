@@ -1,7 +1,7 @@
 local command = {
     Name = "p1280",
     Display = "ffmpeg_preview1280",
-    Desc = "compresses the shit out of a piece of media",
+    Desc = "adds the p1280 effect to a piece of media",
     Permission = 32768,
     Enabled = true,
     CommSide = "slash",
