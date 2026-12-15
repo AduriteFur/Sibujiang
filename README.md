@@ -5,10 +5,9 @@ This bot is public cuz whatevs
 
 ## ABOUT
 
-This bot was made for a friend group of mine which makes this bot a joke bot
-If you wanna set this up be my guest cuz idk
-This bot is written in lua uses discordia and other addons
-This bot is written in lua cuz i fucking hate ts js and py
+This bot was made for a friend group to dick around but i made it public cuz why not
+This bot was originally named "two turn tables and a microphone" but thats hard to visualize
+This bot is primarily written in lua script
 
 ## INSTALL
 
