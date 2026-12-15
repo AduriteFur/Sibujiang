@@ -33,7 +33,7 @@ lua scripts/menu.lua --install
 
 if you would like to maintain the bot please read MANUAL.md
 also if you wanna help out feel free to make prs and etc
-also this bot is not made to be used for distribution this is made to only be on a single server / guild
+also this bot is not made to be used for distribution this is made to only be on a single server / guild especially in early stages so idk
 
 Most importantly this project barely uses ai the only time ai was used was for docker images and debuggin
 

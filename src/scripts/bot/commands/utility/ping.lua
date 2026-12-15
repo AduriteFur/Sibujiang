@@ -1,5 +1,3 @@
-local tam = _G.tam
-
 local command = {
     Name = "ping",
     Display = "utility_ping",

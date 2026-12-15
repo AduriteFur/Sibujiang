@@ -10,6 +10,8 @@ local tam = _G.tam
 package.path = package.path
     .. ";./deps/share/lua/5.5/?.lua"
     .. ";./deps/share/lua/5.5/?/init.lua"
+    .. ";./deps/share/lua/5.1/?.lua"
+    .. ";./deps/share/lua/5.1/?/init.lua"
 
 -- modules
 local discordia = require("discordia")
@@ -22,6 +24,9 @@ local rsMods = require("./process/registerModules")
 local globalAssign = require("./utils/templates/globalAssign")
 
 tam.slash = require("discordia-slash").util.tools()
+tam.dbs = {}
+
+
 
 -- variables
 tam.client = discordia.Client():useApplicationCommands()
