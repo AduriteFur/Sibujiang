@@ -14,7 +14,6 @@ This bot is written in lua cuz i fucking hate ts js and py
 
 Run the menu.lua in the folder scripts in the project root
 DO NOT RUN menu.lua ON LUVIT IT ISNT BUILT FOR LUVIT
-most importantly press 4 when in the menu to install all the stuff needed like deps luvit and etc
 
 run this!
 ↓↓↓
@@ -26,6 +25,7 @@ lua scripts/menu.lua --install
 ## DEPS
 
 - Linux Host Machine
+- imagemagick v7+ (due to being unsupported)
 - Lua (5.4 - 5.5 specifically for the menu) / luvit
 - Run the menu.lua file on lua
 
