@@ -95,13 +95,10 @@ function rsComms.init()
     setupTables()
 
     for id, command in pairs(existing) do
-        local name = command.name:lower()
+        tam.client:deleteGlobalApplicationCommand(id)
 
-        if not tam.Comms.succeeds[name] then
-            tam.client:deleteGlobalApplicationCommand(id)
-            if tam.config.CONF.debug.logging == true then
-                print("Cleaned up " .. name)
-            end
+        if tam.config.CONF.debug.logging == true then
+            print("Cleaned up " .. command.name)
         end
     end
 

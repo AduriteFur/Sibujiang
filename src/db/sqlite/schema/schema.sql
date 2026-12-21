@@ -14,7 +14,7 @@ VALUES
   ('util_scripting', 'false');
 
 -- db!!
-CREATE TABLE IF NOT EXISTS warnings(
+CREATE TABLE IF NOT EXISTS warnings_data(
   warning_id INTEGER PRIMARY KEY,
   user_id TEXT NOT NULL,
   moderator_id TEXT NOT NULL,
@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS warnings(
   created_at INTEGER NOT NULL
 );
 
-CREATE TABLE IF NOT EXISTS levels(
+CREATE TABLE IF NOT EXISTS level_user(
   user_id TEXT PRIMARY KEY,
   xp INTEGER NOT NULL DEFAULT 0,
   level INTEGER NOT NULL DEFAULT 0
