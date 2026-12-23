@@ -1,7 +1,7 @@
 local command = {
     Name = "ffprobe",
     Display = "ffmpeg_probe",
-    Desc = "remuxes a video without re-encoding THIS IS SIMPLE REMUXING",
+    Desc = "shows information about the attachment like codecs and etc",
     Permission = 32768,
     Enabled = true,
     CommSide = "slash",
