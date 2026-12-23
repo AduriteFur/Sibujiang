@@ -10,7 +10,7 @@ local command = {
         {
             Name = "attachment",
             Display = "attachment",
-            Desc = "the video to remux",
+            Desc = "the video to probe",
             Type = _G.tam.Enums.ArgumentType.ATTACHMENT,
             Required = true
         },
