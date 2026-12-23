@@ -45,6 +45,7 @@ src/config/tokens.toml
 # folders
 .vscodium
 .vscode
+.git
 
 # Luvit and deps
 lit

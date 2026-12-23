@@ -1,6 +1,6 @@
 local command = {
     Name = "download",
-    Display = "ytdlp_download",
+    Display = "utility_download",
     Desc = "downloads media from a URL",
     Permission = 32768, -- for members
     Enabled = true,
@@ -27,6 +27,29 @@ local command = {
 
 local rootUtils = require("src.scripts.utils.rootUtils")
 local ytdlp = rootUtils.resolvePath(tam.config.CONF.paths.Apps.ytdlp)
+
+local linkOverrides = {
+    ["v16m-default.tiktokcdn-us.com"] = {
+        "www.tiktok.com",
+        "www.tnktok.com"
+    }
+}
+
+local function ApplyLinkOverride(url)
+    local host = url:match("^https?://([^/%?#]+)")
+    if not host then
+        return url
+    end
+
+    host = host:lower()
+
+    local overrides = linkOverrides[host]
+    if not overrides then
+        return url
+    end
+
+    return overrides[1]
+end
 
 local function Quote(str)
     return "'" .. tostring(str):gsub("'", "'\\''") .. "'"
@@ -58,6 +81,7 @@ function command.init(interaction, l, args)
     end
 
     interaction:replyDeferred(ephemeral)
+    url = ApplyLinkOverride(url)
 
     local temp = os.tmpname()
     os.remove(temp)
